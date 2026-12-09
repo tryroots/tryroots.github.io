@@ -1,4 +1,4 @@
-# Builds the content pages of tryroots.github.io from content_*.py.
+# Builds the content pages of rootsquitbadhabits.com from content_*.py.
 # Run from the repo root:  python _build/build.py
 # Writes: <lang>/<slug>/index.html pages, de|fr|es home pages, alternatives,
 # the content block of the English home (index.html), sitemap.xml, llms.txt,
@@ -18,7 +18,7 @@ from content_topics import TOPICS as TOPIC_TEXT
 from content_lists import LISTS, LIST_ORDER, DISCLOSURE
 from content_lists_i18n import LISTS_I18N, UI as LIST_UI
 
-SITE = 'https://tryroots.github.io'
+SITE = 'https://rootsquitbadhabits.com'
 LANGS = [EN, DE, FR, ES, RO]
 INTENTS = ['smoking', 'vaping', 'drinking', 'porn', 'social', 'gambling', 'food', 'gaming']
 TOPICS = ['multi', 'grow']

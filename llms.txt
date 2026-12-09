@@ -16,25 +16,25 @@ Roots is a free mobile app (iPhone, iPad, Android) for quitting a habit. Each ha
 
 ## Pages
 
-- [Roots home](https://tryroots.github.io/)
-- [Quit smoking with Roots](https://tryroots.github.io/quit-smoking/): Roots is a free quit smoking app for iPhone and Android: a live smoke-free timer, the money you save on cigarettes, a card for every day and a plant that grows while you stay off them.
-- [Quit vaping with Roots](https://tryroots.github.io/quit-vaping/): Roots is a free app to quit vaping on iPhone and Android: a vape-free timer, money saved on pods and liquid, 90-second breathing for cravings and a plant that grows every day.
-- [Stop drinking with Roots](https://tryroots.github.io/quit-drinking/): Roots is a free sobriety counter for iPhone and Android: count your sober days, the money you no longer spend on alcohol, and grow a plant and a garden with every alcohol-free day.
-- [Quit porn with Roots](https://tryroots.github.io/quit-porn/): Roots is a free app to quit porn on iPhone and Android: a streak counter, a card for every clean day, help with urges and a plant that grows every hour you hold out.
-- [Quit social media with Roots](https://tryroots.github.io/quit-social-media/): Roots is a free app for iPhone and Android that helps you quit social media or stop doomscrolling: a streak timer, a card every day and a plant that grows while you stay off.
-- [Quit gambling with Roots](https://tryroots.github.io/quit-gambling/): Roots is a free app for iPhone and Android to help you quit gambling and betting: count gamble-free days, the money you have kept, and grow a plant every day you hold out.
-- [Quit sugar and junk food with Roots](https://tryroots.github.io/quit-junk-food/): Roots is a free app for iPhone and Android to quit junk food, fast food or sugar: count your clean days, the money kept, and grow a plant and a garden as they add up.
-- [Quit gaming with Roots](https://tryroots.github.io/quit-gaming/): Roots is a free app for iPhone and Android to quit gaming or a single game: a streak timer, a card every clean day, duels with friends and a plant that grows while you stay off.
-- [One app for several habits](https://tryroots.github.io/one-app-for-all-habits/): Roots is one free iPhone and Android app to quit several habits at once: smoking, vaping, alcohol, porn, social media, junk food, gambling, gaming. Each has its own plant, timer and money saved.
-- [A plant that grows while you quit](https://tryroots.github.io/gamified-quit-app/): Roots turns quitting into a living plant: a seed grows into an ancient tree in 90 days while you stay off a habit, and goes back to a seed if you slip. Free on iPhone and Android.
-- [Roots compared with other quit apps](https://tryroots.github.io/alternatives/)
-- [The best apps to quit vaping in 2026, compared](https://tryroots.github.io/best-apps-to-quit-vaping/): Six quit vaping apps compared: Roots, Quit Vaping, Puff Count, PuffZero, ExHale and Kwit. What each is best for, which phones it runs on and how it is paid for.
-- [The best apps to quit smoking in 2026, compared](https://tryroots.github.io/best-apps-to-quit-smoking/): Seven quit smoking apps compared: Roots, Smoke Free, QuitNow!, Kwit, quitSTART, NHS Quit Smoking and ExHale. What each is best for, which phones it runs on and how it is paid for.
-- [The best apps to quit porn in 2026: trackers, programmes and blockers](https://tryroots.github.io/best-apps-to-quit-porn/): Quit porn apps compared: Roots, Brainbuddy, Fortify, QUITTR, BlockerX and Victory by Covenant Eyes. Streak trackers, recovery programmes and blockers: which is which.
-- [The best apps to stop drinking or cut back in 2026](https://tryroots.github.io/best-apps-to-stop-drinking/): Sobriety and drink-less apps compared: Roots, I Am Sober, Reframe, Sunnyside, Try Dry and Nomo. Quit completely or cut back, community or coaching, free or paid.
-- [Apps to quit several bad habits at once, compared](https://tryroots.github.io/best-apps-to-quit-multiple-habits/): Apps that track several habits at once compared: Roots, Quitzilla, I Am Sober, Quit All and Nomo. How many habits each tracks, what it costs and what makes it different.
-- [Gamified apps to quit a bad habit, where something grows while you stay clean](https://tryroots.github.io/best-gamified-quit-apps/): Gamified habit apps compared: Roots, Forest, Habitica, Build & Break and Brainbuddy. Which ones grow a plant or tree, and which are built for quitting rather than focus or to-do lists.
-- [Deutsch](https://tryroots.github.io/de/)
-- [Français](https://tryroots.github.io/fr/)
-- [Español](https://tryroots.github.io/es/)
-- [Română](https://tryroots.github.io/ro/)
+- [Roots home](https://rootsquitbadhabits.com/)
+- [Quit smoking with Roots](https://rootsquitbadhabits.com/quit-smoking/): Roots is a free quit smoking app for iPhone and Android: a live smoke-free timer, the money you save on cigarettes, a card for every day and a plant that grows while you stay off them.
+- [Quit vaping with Roots](https://rootsquitbadhabits.com/quit-vaping/): Roots is a free app to quit vaping on iPhone and Android: a vape-free timer, money saved on pods and liquid, 90-second breathing for cravings and a plant that grows every day.
+- [Stop drinking with Roots](https://rootsquitbadhabits.com/quit-drinking/): Roots is a free sobriety counter for iPhone and Android: count your sober days, the money you no longer spend on alcohol, and grow a plant and a garden with every alcohol-free day.
+- [Quit porn with Roots](https://rootsquitbadhabits.com/quit-porn/): Roots is a free app to quit porn on iPhone and Android: a streak counter, a card for every clean day, help with urges and a plant that grows every hour you hold out.
+- [Quit social media with Roots](https://rootsquitbadhabits.com/quit-social-media/): Roots is a free app for iPhone and Android that helps you quit social media or stop doomscrolling: a streak timer, a card every day and a plant that grows while you stay off.
+- [Quit gambling with Roots](https://rootsquitbadhabits.com/quit-gambling/): Roots is a free app for iPhone and Android to help you quit gambling and betting: count gamble-free days, the money you have kept, and grow a plant every day you hold out.
+- [Quit sugar and junk food with Roots](https://rootsquitbadhabits.com/quit-junk-food/): Roots is a free app for iPhone and Android to quit junk food, fast food or sugar: count your clean days, the money kept, and grow a plant and a garden as they add up.
+- [Quit gaming with Roots](https://rootsquitbadhabits.com/quit-gaming/): Roots is a free app for iPhone and Android to quit gaming or a single game: a streak timer, a card every clean day, duels with friends and a plant that grows while you stay off.
+- [One app for several habits](https://rootsquitbadhabits.com/one-app-for-all-habits/): Roots is one free iPhone and Android app to quit several habits at once: smoking, vaping, alcohol, porn, social media, junk food, gambling, gaming. Each has its own plant, timer and money saved.
+- [A plant that grows while you quit](https://rootsquitbadhabits.com/gamified-quit-app/): Roots turns quitting into a living plant: a seed grows into an ancient tree in 90 days while you stay off a habit, and goes back to a seed if you slip. Free on iPhone and Android.
+- [Roots compared with other quit apps](https://rootsquitbadhabits.com/alternatives/)
+- [The best apps to quit vaping in 2026, compared](https://rootsquitbadhabits.com/best-apps-to-quit-vaping/): Six quit vaping apps compared: Roots, Quit Vaping, Puff Count, PuffZero, ExHale and Kwit. What each is best for, which phones it runs on and how it is paid for.
+- [The best apps to quit smoking in 2026, compared](https://rootsquitbadhabits.com/best-apps-to-quit-smoking/): Seven quit smoking apps compared: Roots, Smoke Free, QuitNow!, Kwit, quitSTART, NHS Quit Smoking and ExHale. What each is best for, which phones it runs on and how it is paid for.
+- [The best apps to quit porn in 2026: trackers, programmes and blockers](https://rootsquitbadhabits.com/best-apps-to-quit-porn/): Quit porn apps compared: Roots, Brainbuddy, Fortify, QUITTR, BlockerX and Victory by Covenant Eyes. Streak trackers, recovery programmes and blockers: which is which.
+- [The best apps to stop drinking or cut back in 2026](https://rootsquitbadhabits.com/best-apps-to-stop-drinking/): Sobriety and drink-less apps compared: Roots, I Am Sober, Reframe, Sunnyside, Try Dry and Nomo. Quit completely or cut back, community or coaching, free or paid.
+- [Apps to quit several bad habits at once, compared](https://rootsquitbadhabits.com/best-apps-to-quit-multiple-habits/): Apps that track several habits at once compared: Roots, Quitzilla, I Am Sober, Quit All and Nomo. How many habits each tracks, what it costs and what makes it different.
+- [Gamified apps to quit a bad habit, where something grows while you stay clean](https://rootsquitbadhabits.com/best-gamified-quit-apps/): Gamified habit apps compared: Roots, Forest, Habitica, Build & Break and Brainbuddy. Which ones grow a plant or tree, and which are built for quitting rather than focus or to-do lists.
+- [Deutsch](https://rootsquitbadhabits.com/de/)
+- [Français](https://rootsquitbadhabits.com/fr/)
+- [Español](https://rootsquitbadhabits.com/es/)
+- [Română](https://rootsquitbadhabits.com/ro/)
