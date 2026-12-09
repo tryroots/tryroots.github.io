@@ -77,3 +77,18 @@ body *, .more * { box-sizing:border-box; }
 .more .page h2:first-child { margin-top:8px; }
 .langline { margin-top:24px; }
 html.jump .more, html.tap .more { display:none; }
+
+/* Comparison pages */
+.disclose { margin-top:14px; max-width:70ch; }
+.tablewrap { overflow-x:auto; border:1px solid var(--line); border-radius:14px; }
+table.picks { border-collapse:collapse; width:100%; min-width:620px; font-size:14px; }
+table.picks th, table.picks td { text-align:left; padding:10px 12px; border-bottom:1px solid var(--line); vertical-align:top; }
+table.picks th { color:var(--muted); font-weight:600; font-size:12px; text-transform:uppercase; letter-spacing:.06em; background:var(--card); }
+table.picks tr:last-child td { border-bottom:0; }
+.page section.app { margin-top:30px; padding:16px 18px; background:var(--card); border:1px solid var(--line); border-radius:14px; }
+.page section.app h2 { margin:0 0 8px; font-size:19px; color:var(--fg); }
+.page section.app.ours { border-color:rgba(74,222,128,.45); }
+.page section.app p { margin-bottom:8px; }
+.page section.app .best { color:#e9dfc8; }
+.page ul.bullets { list-style:disc; padding-left:20px; }
+.page ul.bullets li { margin-bottom:6px; }

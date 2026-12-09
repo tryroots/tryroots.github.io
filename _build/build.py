@@ -14,6 +14,8 @@ from content_de import DE
 from content_fr import FR
 from content_es import ES
 from content_topics import TOPICS as TOPIC_TEXT
+from content_lists import LISTS, LIST_ORDER, DISCLOSURE
+from content_lists_i18n import LISTS_I18N, UI as LIST_UI
 
 SITE = 'https://tryroots.github.io'
 LANGS = [EN, DE, FR, ES]
@@ -49,6 +51,41 @@ def section_topics(L, exclude=None):
     T = TOPIC_TEXT[L['lang']]
     links = ''.join(f'<li><a href="{topic_path(L, k)}">{e(T[k]["short"])}</a></li>' for k in TOPICS if k != exclude)
     return f'<section><h2>{e(T["more"])}</h2><ul class="habits">{links}</ul></section>'
+
+
+LIST_SHORT = {
+ 'en': {'vaping': 'Best apps to quit vaping', 'smoking': 'Best apps to quit smoking', 'porn': 'Best apps to quit porn', 'drinking': 'Best apps to stop drinking', 'multi': 'Apps for several habits at once', 'grow': 'Gamified quit apps'},
+ 'de': {'vaping': 'Apps zum Vapen aufhören', 'smoking': 'Apps zum Rauchen aufhören', 'porn': 'Apps gegen Pornos', 'drinking': 'Apps gegen Alkohol', 'multi': 'Apps für mehrere Gewohnheiten', 'grow': 'Gamification-Apps'},
+ 'fr': {'vaping': 'Apps pour arrêter de vapoter', 'smoking': 'Apps pour arrêter de fumer', 'porn': 'Apps pour arrêter le porno', 'drinking': "Apps pour arrêter l'alcool", 'multi': 'Apps pour plusieurs habitudes', 'grow': 'Apps ludiques'},
+ 'es': {'vaping': 'Apps para dejar de vapear', 'smoking': 'Apps para dejar de fumar', 'porn': 'Apps para dejar el porno', 'drinking': 'Apps para dejar el alcohol', 'multi': 'Apps para varios hábitos', 'grow': 'Apps gamificadas'},
+}
+
+
+def list_data(L, key):
+    """The comparison page for one language: English facts, local wording."""
+    en = LISTS[key]
+    if L['lang'] == 'en':
+        return en, [dict(a) for a in en['apps']], DISCLOSURE
+    tr = LISTS_I18N[L['lang']][key]
+    apps = []
+    for a, (best, text, stores, price) in zip(en['apps'], tr['apps']):
+        x = dict(a, best=best, text=text, stores=stores, price=price)
+        if a.get('roots'):
+            x['name'] = f"{L['name']} ({LIST_UI[L['lang']]['ours']})"
+        apps.append(x)
+    assert len(apps) == len(en['apps']) == len(tr['apps']), (L['lang'], key)
+    return tr, apps, LIST_UI[L['lang']]['disclosure']
+
+
+def list_path(L, key):
+    base = '' if L['lang'] == 'en' else f"/{L['lang']}"
+    slug = LISTS[key]['slug'] if L['lang'] == 'en' else LISTS_I18N[L['lang']][key]['slug']
+    return f"{base}/{slug}/"
+
+
+def section_lists(L, exclude=None):
+    links = ''.join(f'<li><a href="{list_path(L, k)}">{e(LIST_SHORT[L["lang"]][k])}</a></li>' for k in LIST_ORDER if k != exclude)
+    return f'<section><h2>{e(LIST_UI[L["lang"]]["compared"])}</h2><ul class="habits">{links}</ul></section>'
 
 
 def abs_url(p):
@@ -205,6 +242,7 @@ def build_intents():
             blocks.append(section_faq(L, faqs))
             blocks.append(section_habits(L, L['ui']['other'], exclude=key))
             blocks.append(section_topics(L))
+            blocks.append(section_lists(L))
             path = alt[L['lang']]
             write(path, page(L, path, I['title'], I['meta'], I['h1'], I['lead'], blocks, alt,
                              [app_jsonld(L, path), faq_jsonld(faqs)], f'{L["lang"]}-{I["slug"]}'))
@@ -215,7 +253,7 @@ def build_intents():
 def home_blocks(L):
     H = L['home']
     return [f'<section class="split">{shot(L, "3-garden-grows")}<div>' + ''.join(f'<p>{e(p)}</p>' for p in H['body']) + '</div></section>',
-            section_habits(L, L['ui']['all_habits']), section_topics(L), section_how(L), section_plans(L), section_faq(L, L['faq_shared'])]
+            section_habits(L, L['ui']['all_habits']), section_topics(L), section_lists(L), section_how(L), section_plans(L), section_faq(L, L['faq_shared'])]
 
 
 def build_topics():
@@ -231,6 +269,7 @@ def build_topics():
             blocks.append(section_faq(L, faqs))
             blocks.append(section_habits(L, L['ui']['all_habits']))
             blocks.append(section_topics(L, exclude=key))
+            blocks.append(section_lists(L))
             path = alt[L['lang']]
             write(path, page(L, path, I['title'], I['meta'], I['h1'], I['lead'], blocks, alt,
                              [app_jsonld(L, path), faq_jsonld(faqs)], f'{L["lang"]}-{I["slug"]}'))
@@ -275,11 +314,43 @@ def build_alternatives():
     L, A = EN, EN['alternatives']
     path = f'/{A["slug"]}/'
     pts = ''.join(f'<li><h3>{e(t)}</h3><p>{e(d)}</p></li>' for t, d in A['points'])
-    blocks = [f'<section><ul class="cards">{pts}</ul></section>', section_plans(L),
+    blocks = [f'<section><ul class="cards">{pts}</ul></section>', section_lists(L), section_plans(L),
               section_faq(L, L['faq_shared']), section_habits(L, L['ui']['all_habits'])]
     write(path, page(L, path, A['title'], A['meta'], A['h1'], A['lead'], blocks, {'en': path},
                      [app_jsonld(L, path), faq_jsonld(L['faq_shared'])], 'en-alternatives'))
     return [(path, {'en': path})]
+
+
+def build_lists():
+    urls = []
+    for key in LIST_ORDER:
+        alt = {L['lang']: list_path(L, key) for L in LANGS}
+        for L in LANGS:
+            D, apps, disclosure = list_data(L, key)
+            U = LIST_UI[L['lang']]
+            path = alt[L['lang']]
+            rows = ''.join(f'<tr><td><a href="#app-{i + 1}">{e(a["name"])}</a></td><td>{e(a["best"])}</td><td>{e(a["stores"])}</td><td>{e(a["price"])}</td></tr>'
+                           for i, a in enumerate(apps))
+            table = (f'<section><h2>{e(U["glance"])}</h2><div class="tablewrap"><table class="picks"><thead><tr><th>{e(U["app"])}</th><th>{e(U["best"])}</th>'
+                     f'<th>{e(U["runs"])}</th><th>{e(U["price"])}</th></tr></thead><tbody>{rows}</tbody></table></div></section>')
+            cards = ''
+            for i, a in enumerate(apps):
+                links = ' · '.join(f'<a href="{e(u)}" rel="noopener">{e(t)}</a>' for t, u in a['links'])
+                cards += (f'<section class="app{" ours" if a.get("roots") else ""}" id="app-{i + 1}"><h2>{i + 1}. {e(a["name"])}</h2>'
+                          f'<p class="best"><b>{e(U["best"])}:</b> {e(a["best"])}</p><p>{e(a["text"])}</p>'
+                          f'<p class="muted small"><b>{e(U["runs"])}:</b> {e(a["stores"])} · <b>{e(U["price"])}:</b> {e(a["price"])}</p>'
+                          f'<p class="small">{links}</p></section>')
+            choose = ''.join(f'<li>{e(x)}</li>' for x in D['choose'])
+            blocks = [f'<p class="muted small disclose">{e(disclosure)}</p>', table, cards,
+                      f'<section><h2>{e(U["choose"])}</h2><ul class="bullets">{choose}</ul></section>',
+                      section_faq(L, D['faq']), section_lists(L, exclude=key), section_habits(L, L['ui']['all_habits'])]
+            item_list = {'@context': 'https://schema.org', '@type': 'ItemList', 'name': D['h1'],
+                         'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'name': a['name'], 'url': a['links'][0][1]}
+                                             for i, a in enumerate(apps)]}
+            write(path, page(L, path, D['title'], D['meta'], D['h1'], D['lead'], blocks, alt,
+                             [app_jsonld(L, path), item_list, faq_jsonld(D['faq'])], f'{L["lang"]}-{D["slug"]}'))
+            urls.append((path, alt))
+    return urls
 
 
 def build_sitemap(urls):
@@ -319,6 +390,8 @@ def build_llms():
         T = TOPIC_TEXT['en'][k]
         lines.append(f'- [{T["short"]}]({abs_url(topic_path(L, k))}): {T["meta"]}')
     lines.append(f'- [Roots compared with other quit apps]({SITE}/alternatives/)')
+    for k in LIST_ORDER:
+        lines.append(f'- [{LISTS[k]["h1"]}]({abs_url(list_path(L, k))}): {LISTS[k]["meta"]}')
     for X in LANGS[1:]:
         lines.append(f'- [{X["lang_name"]}]({abs_url(home_path(X))})')
     write('/llms.txt', '\n'.join(lines) + '\n')
@@ -345,7 +418,7 @@ if __name__ == '__main__':
     urls = build_intents() + build_topics()
     hurls, alt = build_homes()
     build_en_home(alt)
-    urls += hurls + build_alternatives()
+    urls += hurls + build_alternatives() + build_lists()
     all_urls = build_sitemap(urls)
     build_llms()
     open(os.path.join(HERE, 'urls.txt'), 'w').write('\n'.join(sorted(all_urls)) + '\n')
