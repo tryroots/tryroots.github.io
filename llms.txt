@@ -37,3 +37,4 @@ Roots is a free mobile app (iPhone, iPad, Android) for quitting a habit. Each ha
 - [Deutsch](https://tryroots.github.io/de/)
 - [Français](https://tryroots.github.io/fr/)
 - [Español](https://tryroots.github.io/es/)
+- [Română](https://tryroots.github.io/ro/)

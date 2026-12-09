@@ -13,12 +13,13 @@ from content_en import EN
 from content_de import DE
 from content_fr import FR
 from content_es import ES
+from content_ro import RO
 from content_topics import TOPICS as TOPIC_TEXT
 from content_lists import LISTS, LIST_ORDER, DISCLOSURE
 from content_lists_i18n import LISTS_I18N, UI as LIST_UI
 
 SITE = 'https://tryroots.github.io'
-LANGS = [EN, DE, FR, ES]
+LANGS = [EN, DE, FR, ES, RO]
 INTENTS = ['smoking', 'vaping', 'drinking', 'porn', 'social', 'gambling', 'food', 'gaming']
 TOPICS = ['multi', 'grow']
 APPLE_ID, PKG = '6808912952', 'com.fineasbn.roots'
@@ -57,6 +58,7 @@ LIST_SHORT = {
  'en': {'vaping': 'Best apps to quit vaping', 'smoking': 'Best apps to quit smoking', 'porn': 'Best apps to quit porn', 'drinking': 'Best apps to stop drinking', 'multi': 'Apps for several habits at once', 'grow': 'Gamified quit apps'},
  'de': {'vaping': 'Apps zum Vapen aufhören', 'smoking': 'Apps zum Rauchen aufhören', 'porn': 'Apps gegen Pornos', 'drinking': 'Apps gegen Alkohol', 'multi': 'Apps für mehrere Gewohnheiten', 'grow': 'Gamification-Apps'},
  'fr': {'vaping': 'Apps pour arrêter de vapoter', 'smoking': 'Apps pour arrêter de fumer', 'porn': 'Apps pour arrêter le porno', 'drinking': "Apps pour arrêter l'alcool", 'multi': 'Apps pour plusieurs habitudes', 'grow': 'Apps ludiques'},
+ 'ro': {'vaping': 'Aplicații ca să te lași de vape', 'smoking': 'Aplicații ca să te lași de fumat', 'porn': 'Aplicații ca să te lași de porno', 'drinking': 'Aplicații ca să te lași de alcool', 'multi': 'Aplicații pentru mai multe vicii', 'grow': 'Aplicații gamificate'},
  'es': {'vaping': 'Apps para dejar de vapear', 'smoking': 'Apps para dejar de fumar', 'porn': 'Apps para dejar el porno', 'drinking': 'Apps para dejar el alcohol', 'multi': 'Apps para varios hábitos', 'grow': 'Apps gamificadas'},
 }
 
@@ -403,7 +405,8 @@ def build_shots():
     os.makedirs(out, exist_ok=True)
     names = {I['shot'] for L in LANGS for I in L['intents'].values()} | {'3-garden-grows'} | {TOPIC_TEXT['en'][k]['shot'] for k in TOPICS}
     for L in LANGS:
-        src_dir = os.path.join(SHOTS_SRC, 'ios67') if L['lang'] == 'en' else os.path.join(SHOTS_SRC, L['lang'], 'ios67')
+        # The app has no Romanian screenshots (nor a Romanian UI): Romanian pages show the English ones.
+        src_dir = os.path.join(SHOTS_SRC, 'ios67') if L['lang'] in ('en', 'ro') else os.path.join(SHOTS_SRC, L['lang'], 'ios67')
         for n in sorted(names):
             dst = os.path.join(out, f'{L["lang"]}-{n}.webp')
             if os.path.exists(dst):

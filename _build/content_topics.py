@@ -144,3 +144,39 @@ TOPICS = {
   },
  },
 }
+
+TOPICS['ro'] = {
+ 'more': 'Mai multe despre Roots',
+ 'multi': {
+  'slug': 'o-aplicatie-pentru-mai-multe-vicii', 'short': 'O aplicație pentru mai multe vicii', 'shot': '1-plant-per-habit',
+  'title': 'O singură aplicație ca să te lași de mai multe vicii deodată: fumat, vape, alcool, porno, scroll | Roots',
+  'meta': 'Roots e o aplicație gratuită pentru iPhone și Android ca să te lași de mai multe vicii deodată: fumat, vape, alcool, porno, social media, junk food, jocuri de noroc, gaming. Fiecare cu planta, cronometrul și banii lui.',
+  'h1': 'O singură aplicație ca să te lași de mai multe vicii deodată',
+  'lead': 'Roots e o aplicație pentru iPhone și Android în care te poți lăsa de mai multe obiceiuri în același timp: fumat, vape, alcool, porno, social media, junk food, jocuri de noroc, gaming sau orice obicei numești tu. Fiecare are planta lui, cronometrul lui live și contorul lui de bani, unul lângă altul în aceeași grădină.',
+  'body': [
+   'Viciile vin des în pereche: un pahar și o țigară, o noapte târzie și telefonul. În Roots fiecare e urmărit separat, așa că o recădere la unul nu le resetează pe celelalte: doar planta aceea redevine sămânță. Fiecare zi curată a fiecărei plante crește și o grădină comună cu zece etape, care nu pierde niciuna.',
+   'Planul gratuit acoperă un obicei, fără limită de timp și fără reclame. Roots Pro urmărește până la patru deodată, cu toate cardurile, tiparul din spatele recăderilor și dueluri nelimitate.',
+  ],
+  'faq': [
+   ('De câte obiceiuri mă pot lăsa deodată cu Roots?', 'De unul în planul gratuit, de până la patru deodată cu Roots Pro. Fiecare are planta, cronometrul, contorul de bani, cardurile și pragurile lui.'),
+   ('O recădere la un obicei le resetează pe celelalte?', 'Nu. Doar planta acelui obicei redevine sămânță. Celelalte plante și grădina continuă să crească.'),
+   ('Ce obiceiuri pot urmări?', 'Fumatul, vape-ul, alcoolul, porno, social media, junk food, jocurile de noroc și gaming-ul sunt incluse, iar orice alt obicei îl poți numi tu.'),
+  ],
+ },
+ 'grow': {
+  'slug': 'aplicatie-gamificata-renuntare', 'short': 'O plantă care crește cât reziști', 'shot': '3-garden-grows',
+  'title': 'Aplicație gamificată ca să te lași de un viciu: o plantă crește în fiecare zi curată (iPhone și Android) | Roots',
+  'meta': 'Roots transformă renunțarea într-o plantă vie: o sămânță devine copac bătrân în 90 de zile cât timp reziști, și redevine sămânță dacă recazi. Gratuit pe iPhone și Android.',
+  'h1': 'O aplicație gamificată ca să te lași de un viciu, în care o plantă crește cât timp reziști',
+  'lead': 'Roots e o aplicație gratuită pentru iPhone și Android care îți face seria vie. Plantezi o sămânță pentru un obicei de care vrei să scapi, iar ea crește cu fiecare oră: lăstar după o zi, puiet după o săptămână, copac după 30 de zile și copac bătrân la 90 de zile. Dacă recazi, redevine sămânță.',
+  'body': [
+   'Toate zilele curate la un loc cresc o grădină prin zece etape, de la pământ gol la pietre de călcat, un izvor, flori, un iaz, felinare și cireși înfloriți după un an. O recădere nu-ți ia nicio etapă. Insignele marchează prima zi, prima săptămână, 30 de zile și trei luni.',
+   'Adaugi prieteni, vă vedeți grădinile și vă duelați pe același obicei 3, 7, 14 sau 30 de zile: cine cedează primul pierde. Când vine pofta, 90 de secunde de respirație ghidată te ajută să-ți păstrezi seria.',
+  ],
+  'faq': [
+   ('Roots e ca Forest?', 'În amândouă crește ceva cât timp reziști, dar Forest e un cronometru de concentrare pentru sesiuni fără telefon. Roots te însoțește când te lași de un obicei, zile și luni la rând: planta crește cât timp rămâi curat.'),
+   ('Ce se întâmplă cu planta dacă recad?', 'Redevine sămânță, iar Roots te întreabă ce a declanșat recăderea. Grădina păstrează fiecare etapă atinsă.'),
+   ('Roots e pe iPhone și pe Android?', 'Da. Roots e în App Store pentru iPhone și iPad și pe Google Play pentru Android, cu același cont pe amândouă.'),
+  ],
+ },
+}
