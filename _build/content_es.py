@@ -21,14 +21,17 @@ ES = {
   'body': [
    'Un contador de racha es un número que se olvida. Roots lo convierte en algo que puedes ver: una semilla que es un brote al primer día, un arbolito a la semana, un árbol a los 30 días y un árbol ancestral a los 90 días. Si recaes, la planta vuelve a ser semilla. Cada día limpio también hace crecer tu jardín: diez etapas, y ninguna se pierde nunca.',
    'Dentro de cada planta hay un temporizador en vivo, el dinero ahorrado, una tarjeta nueva para cada día limpio, un ejercicio de respiración de 90 segundos para los antojos y el patrón detrás de tus recaídas. Puedes agregar amigos y retarlos a un duelo con el mismo hábito.',
+   'Cada cuenta recibe una vez una semana de Roots Pro de regalo: hasta cuatro plantas, todas las tarjetas y un pino, un cerezo o un bonsái en lugar de la planta clásica. Nada que comprar, nada que cancelar: el día 8 vuelves a Free, salvo que elijas Pro. En el jardín también te espera un pequeño reto del día, como caminar 10 minutos sin el teléfono.',
   ],
  },
  'how': {
   'items': [
    ('Una planta por hábito', 'Semilla, brote (1 día), arbolito (7 días), árbol (30 días), árbol ancestral (90 días). Una recaída devuelve la planta a semilla.'),
+   ('Elige tu árbol', 'Planta cada hábito como la planta clásica o, con Pro, como pino, cerezo o bonsái. Puedes cambiarlo después: la planta conserva sus días y su etapa.'),
    ('Un jardín que nunca se encoge', 'Todos tus días limpios se suman en un jardín de diez etapas, de tierra desnuda a cerezos en flor al año. Una recaída no quita ninguna etapa.'),
    ('Temporizador en vivo y dinero ahorrado', 'Días, horas, minutos y segundos desde la última vez, para cada hábito, y lo que no gastaste. Nada que anotar.'),
    ('Una tarjeta nueva cada día limpio', 'Lo que pasa en tu cuerpo, una actitud para el día e hitos: 1, 3, 7, 14, 30, 90, 180 y 365 días.'),
+   ('Un pequeño reto cada día', 'Una cosa pequeña para hoy, como caminar 10 minutos sin el teléfono o 10 flexiones cuando llega el antojo. Nunca mueve tu planta, y saltártelo no cuesta nada.'),
    ('Ayuda cuando llega el antojo', 'Toca «Estoy resistiendo» para 90 segundos de respiración guiada. El antojo pasa, la racha se queda.'),
    ('Tu propio patrón', 'Si recaes, Roots pregunta qué lo provocó: estrés, aburrimiento, soledad, celebración, otras personas. Luego te muestra tu detonante número uno.'),
    ('Amigos y duelos', 'Agrega amigos, vean sus jardines y compitan en un duelo con el mismo hábito durante 3, 7, 14 o 30 días. El primero que cede pierde.'),
@@ -36,13 +39,13 @@ ES = {
  },
  'plans': {
   'free_title': 'Gratis, para siempre',
-  'free': 'Un hábito, el jardín completo, el temporizador en vivo, el dinero ahorrado, los ocho hitos y las insignias, la tarjeta del día, el ejercicio de respiración, amigos, un duelo a la vez de 3 o 7 días y todo tu historial. Sin anuncios.',
+  'free': 'Un hábito, el jardín completo, el temporizador en vivo, el dinero ahorrado, los ocho hitos y las insignias, la tarjeta del día, un pequeño reto diario, el ejercicio de respiración, amigos, un duelo a la vez de 3 o 7 días y todo tu historial. Sin anuncios.',
   'pro_title': 'Roots Pro (opcional)',
-  'pro': ['Hasta cuatro hábitos a la vez', 'Todas las tarjetas, también las de los días que te perdiste', 'El patrón detrás de tus recaídas', 'Duelos ilimitados, de hasta 30 días', 'Emoji personalizado para cada hábito'],
-  'note': 'Suscripción mensual o anual, en tu moneda dentro de la app. Cancela cuando quieras.',
+  'pro': ['Hasta cuatro hábitos a la vez', 'Árboles: pino, cerezo, bonsái', 'Todas las tarjetas, también las de los días que te perdiste', 'El patrón detrás de tus recaídas', 'Duelos ilimitados, de hasta 30 días', 'Emoji personalizado para cada hábito'],
+  'note': 'Suscripción mensual o anual, en tu moneda dentro de la app. Cancela cuando quieras. Cada cuenta recibe una vez 7 días de Pro de regalo: nada que comprar, nada que cancelar.',
  },
  'faq_shared': [
-  ('¿Roots es gratis?', 'Sí. Roots se descarga gratis y es gratis para siempre con un hábito, sin anuncios. Roots Pro es una suscripción mensual o anual opcional para hasta cuatro hábitos y algunos extras.'),
+  ('¿Roots es gratis?', 'Sí. Roots se descarga gratis y es gratis para siempre con un hábito, sin anuncios. Roots Pro es una suscripción mensual o anual opcional para hasta cuatro hábitos y algunos extras. Cada cuenta recibe una vez 7 días de Pro de regalo, sin nada que cancelar.'),
   ('¿En qué teléfonos funciona Roots?', 'iPhone y iPad (App Store) y teléfonos Android (Google Play).'),
   ('¿En qué idiomas está Roots?', 'Español, inglés, alemán y francés.'),
   ('¿Qué pasa si recaigo?', 'Toca «Recaí». La planta de ese hábito vuelve a ser semilla y Roots te pregunta qué lo provocó. Tu jardín conserva cada etapa alcanzada y tu historial cada racha.'),

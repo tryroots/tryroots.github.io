@@ -19,9 +19,9 @@ UI = {
 
 # Shared phrases
 _R = {
- 'de': ('iPhone, iPad, Android', 'Gratis für eine Gewohnheit, ohne Werbung; optionales Roots-Pro-Abo'),
- 'fr': ('iPhone, iPad, Android', 'Gratuit pour une habitude, sans pub ; abonnement Roots Pro facultatif'),
- 'es': ('iPhone, iPad, Android', 'Gratis para un hábito, sin anuncios; suscripción Roots Pro opcional'),
+ 'de': ('iPhone, iPad, Android', 'Gratis für eine Gewohnheit, ohne Werbung; optionales Roots-Pro-Abo, 7 Tage Pro geschenkt'),
+ 'fr': ('iPhone, iPad, Android', 'Gratuit pour une habitude, sans pub ; abonnement Roots Pro facultatif, 7 jours de Pro offerts'),
+ 'es': ('iPhone, iPad, Android', 'Gratis para un hábito, sin anuncios; suscripción Roots Pro opcional, 7 días de Pro de regalo'),
 }
 IAP = {'de': 'Gratis mit In-App-Käufen', 'fr': 'Gratuit avec achats intégrés', 'es': 'Gratis con compras dentro de la app'}
 SUB = {'de': 'Abo erforderlich', 'fr': 'Abonnement requis', 'es': 'Suscripción requerida'}
@@ -121,7 +121,7 @@ LISTS_I18N = {
    'h1': 'Gamification-Apps zum Aufhören, in denen etwas wächst, solange du durchhältst',
    'lead': 'Mehrere Apps lassen als Belohnung etwas wachsen, aber für verschiedene Zwecke. Forest lässt einen Baum wachsen, solange du für eine Fokus-Sitzung das Handy weglegst. Habitica macht Aufgaben zum Rollenspiel. Build & Break gießt eine Pflanze mit täglichen Check-ins. Roots ist fürs Aufhören gemacht: Eine Pflanze wächst mit jeder Stunde ohne, vom Samen zum uralten Baum in 90 Tagen, und wird bei einem Rückfall wieder zum Samen.',
    'apps': [
-    ('Eine Gewohnheit aufgeben, mit einer Pflanze, die von selbst wächst', 'Keine Check-ins: Die Pflanze wächst von selbst mit jeder Stunde ohne, und alle Tage ohne lassen einen Garten mit zehn Stufen wachsen. Duelle mit Freunden, Abzeichen, tägliche Karten und Atemübung gegen Verlangen.', *_R['de']),
+    ('Eine Gewohnheit aufgeben, mit einer Pflanze, die von selbst wächst', 'Keine Check-ins: Die Pflanze wächst von selbst mit jeder Stunde ohne, und alle Tage ohne lassen einen Garten mit zehn Stufen wachsen. Duelle mit Freunden, Abzeichen, tägliche Karten und Atemübung gegen Verlangen. Mit Pro: Kiefer, Kirsche oder Bonsai.', *_R['de']),
     ('Das Handy weglegen, um fokussiert zu bleiben', 'Jede Minute Fokus lässt einen Baum wachsen; wer die App verlässt, verliert ihn. Gemacht für Fokus-Sitzungen und Bildschirmzeit, nicht fürs Aufgeben einer Gewohnheit über Monate.', 'iPhone, Android, Chrome, Firefox', 'Gratis, mit optionalem Plus-Abo'),
     ('Aufgaben und gute Gewohnheiten als Rollenspiel', 'Erstelle einen Avatar, hake echte Aufgaben und Gewohnheiten ab, verdiene Gold, Erfahrung und Ausrüstung, spiele in Gruppen und Challenges. Zum Aufbauen von Gewohnheiten und To-dos.', 'iPhone, iPad, Web', IAP['de']),
     ('Eine Pflanze, gegossen durch tägliche Check-ins', 'Jede Gewohnheit ist eine Pflanze: Tägliche Check-ins gießen sie, ein verpasster Tag lässt sie welken. Zum Aufbauen und Ablegen von Gewohnheiten.', 'iPhone, iPad, Mac', IAP['de']),
@@ -141,7 +141,7 @@ LISTS_I18N['fr'] = {
   'h1': 'Les meilleures apps pour arrêter de vapoter en 2026, comparées',
   'lead': 'Il n\'y a pas une seule meilleure app pour arrêter de vapoter : tout dépend si tu veux réduire bouffée par bouffée ou arrêter d\'un coup. Pour compter et réduire, Puff Count, Quit Vaping ou PuffZero. Pour un plan structuré, ExHale ou Kwit. Pour arrêter d\'un coup et voir le temps sans vape grandir comme une plante : Roots.',
   'apps': [
-   ('Arrêter d\'un coup et voir chaque jour sans vape faire pousser une plante', 'Plante une graine le jour où tu arrêtes : un chrono sans vape, l\'argent gardé sur les pods et les puffs, une carte chaque jour sans et 90 secondes de respiration contre les envies. Avec Pro, la vape et la cigarette en deux plantes. Roots ne compte pas les bouffées.', 'iPhone, iPad, Android', 'Gratuit pour une habitude, sans pub ; abonnement Roots Pro facultatif'),
+   ('Arrêter d\'un coup et voir chaque jour sans vape faire pousser une plante', 'Plante une graine le jour où tu arrêtes : un chrono sans vape, l\'argent gardé sur les pods et les puffs, une carte chaque jour sans et 90 secondes de respiration contre les envies. Avec Pro, la vape et la cigarette en deux plantes. Roots ne compte pas les bouffées.', 'iPhone, iPad, Android', 'Gratuit pour une habitude, sans pub ; abonnement Roots Pro facultatif, 7 jours de Pro offerts'),
    ('Réduire avec un plan quotidien', 'Un plan avec des objectifs de réduction quotidiens, des suivis des bouffées, pods et e-liquide, un suivi des envies, de la respiration guidée et un système de binôme.', 'iPhone, Apple Watch', IAP['fr']),
    ('Compter chaque bouffée', 'Bouffées comptées d\'un tap, suivi de la nicotine (mg), limites quotidiennes, plan personnalisé et arrêt entre amis.', 'iPhone, iPad, Apple Watch', IAP['fr']),
    ('Noter ses bouffées avec un coach IA', 'Bouffées notées d\'un tap face à une limite quotidienne, pour réduire ou arrêter, un coach IA et un suivi de l\'humeur et des déclencheurs. Elle dit aussi convenir à la cigarette et au cannabis.', 'iPhone, Android', IAP['fr']),
@@ -158,7 +158,7 @@ LISTS_I18N['fr'] = {
   'h1': 'Les meilleures apps pour arrêter de fumer en 2026, comparées',
   'lead': 'La meilleure app pour arrêter de fumer dépend de ce qui te motive. Pour des techniques éprouvées et une grande communauté, Smoke Free et QuitNow! existent depuis longtemps. Pour un programme gratuit d\'un service de santé, quitSTART (États-Unis) et NHS Quit Smoking (Royaume-Uni). Kwit est une app française. Pour voir chaque jour sans tabac grandir comme une plante, avec l\'argent gardé : Roots.',
   'apps': [
-   ('Voir le temps sans tabac grandir, avec l\'argent gardé', 'Un chrono et un compteur d\'argent en direct, une carte chaque jour sans tabac sur ce que fait ton corps, 90 secondes de respiration contre les envies et une plante qui devient arbre millénaire en 90 jours. Après une rechute, Roots demande le déclencheur et montre ton schéma.', 'iPhone, iPad, Android', 'Gratuit pour une habitude, sans pub ; abonnement Roots Pro facultatif'),
+   ('Voir le temps sans tabac grandir, avec l\'argent gardé', 'Un chrono et un compteur d\'argent en direct, une carte chaque jour sans tabac sur ce que fait ton corps, 90 secondes de respiration contre les envies et une plante qui devient arbre millénaire en 90 jours. Après une rechute, Roots demande le déclencheur et montre ton schéma.', 'iPhone, iPad, Android', 'Gratuit pour une habitude, sans pub ; abonnement Roots Pro facultatif, 7 jours de Pro offerts'),
    ('Des techniques présentées comme fondées sur les preuves, sans pub', 'Plus de 40 techniques qu\'elle décrit comme fondées sur les preuves, des conseils contre les envies et l\'argent économisé. Sa description dit que l\'app de base est gratuite et sans pub.', 'iPhone, Apple Watch, Android', IAP['fr']),
    ('Une communauté d\'ex-fumeurs', 'Depuis 2011 : temps sans tabac, cigarettes évitées et argent économisé à l\'accueil, un chat d\'ex-fumeurs, un cours et des indicateurs de santé basés sur les données de l\'OMS.', 'iPhone', IAP['fr']),
    ('Des outils issus des thérapies comportementales', 'Des outils basés sur les thérapies cognitivo-comportementales pour arrêter de fumer ; couvre aussi la réduction de la vape et les substituts nicotiniques.', 'iPhone, Android', IAP['fr']),
@@ -176,7 +176,7 @@ LISTS_I18N['fr'] = {
   'h1': 'Les meilleures apps pour arrêter le porno en 2026 : suivis, programmes et bloqueurs',
   'lead': 'Ces apps font trois métiers différents. Les programmes (Brainbuddy, Fortify, QUITTR) enseignent et accompagnent. Les bloqueurs et apps de responsabilité (BlockerX, Victory by Covenant Eyes) coupent l\'accès ou partagent l\'activité avec une personne de confiance. Les compteurs de série (Roots) rendent ton temps sans visible. Beaucoup combinent un suivi ou un programme avec un bloqueur.',
   'apps': [
-   ('Un compteur de série discret qui fait pousser une plante', 'Compte ta série à la seconde, te donne une carte chaque jour sans, 90 secondes de respiration contre l\'envie et demande le déclencheur après une rechute. N\'affiche aucun contenu et tu peux nommer l\'habitude comme tu veux. Ce n\'est pas un bloqueur.', 'iPhone, iPad, Android', 'Gratuit pour une habitude, sans pub ; abonnement Roots Pro facultatif'),
+   ('Un compteur de série discret qui fait pousser une plante', 'Compte ta série à la seconde, te donne une carte chaque jour sans, 90 secondes de respiration contre l\'envie et demande le déclencheur après une rechute. N\'affiche aucun contenu et tu peux nommer l\'habitude comme tu veux. Ce n\'est pas un bloqueur.', 'iPhone, iPad, Android', 'Gratuit pour une habitude, sans pub ; abonnement Roots Pro facultatif, 7 jours de Pro offerts'),
    ('Un programme éducatif de 100 jours', 'Un programme de 100 jours, des bilans quotidiens, un « Life Tree » qui suit les progrès et des défis en équipe.', 'iPhone, iPad', IAP['fr']),
    ('Coaching, communauté et téléthérapie', 'Une évaluation personnelle qui mène à des vidéos et des défis, un suivi des objectifs, une communauté et un accès à la téléthérapie.', 'iPhone, iPad', 'Gratuit avec achats intégrés (mensuel, annuel ou à vie)'),
    ('Un programme par abonnement', 'Une app de programme avec des formules mensuelle, annuelle et à vie. Attention : une app au nom proche mais différente s\'appelle QUITTER.', 'iPhone', 'Téléchargement gratuit, formules payantes'),
@@ -193,7 +193,7 @@ LISTS_I18N['fr'] = {
   'h1': 'Les meilleures apps pour arrêter l\'alcool ou boire moins en 2026',
   'lead': 'Décide d\'abord si tu veux arrêter complètement ou boire moins. Pour réduire, Reframe et Sunnyside sont faites pour la modération, et Try Dry est une app gratuite d\'une association britannique. Pour arrêter et compter les jours sobres : I Am Sober, Nomo et Roots ; Roots fait pousser une plante et un jardin à chaque jour sans alcool.',
   'apps': [
-   ('Un compteur de sobriété qui fait pousser une plante et un jardin', 'Compte ton temps sans alcool à la seconde, l\'argent non dépensé, des étapes d\'un jour à un an, une carte chaque jour sobre et demande le déclencheur si tu bois. Pour le Dry January ou pour de bon.', 'iPhone, iPad, Android', 'Gratuit pour une habitude, sans pub ; abonnement Roots Pro facultatif'),
+   ('Un compteur de sobriété qui fait pousser une plante et un jardin', 'Compte ton temps sans alcool à la seconde, l\'argent non dépensé, des étapes d\'un jour à un an, une carte chaque jour sobre et demande le déclencheur si tu bois. Pour le Dry January ou pour de bon.', 'iPhone, iPad, Android', 'Gratuit pour une habitude, sans pub ; abonnement Roots Pro facultatif, 7 jours de Pro offerts'),
    ('Engagements quotidiens et grande communauté', 'Un engagement quotidien avec bilan du soir, analyse des déclencheurs, une chronologie du sevrage, l\'argent et le temps gagnés et une communauté.', 'iPhone, Apple Watch (Android selon son site)', 'Gratuit avec achats intégrés (Sober Plus)'),
    ('Boire moins avec un programme quotidien', 'Un programme éducatif de 160 jours que sa fiche dit créé avec l\'Université Emory et l\'Université Harvard, un suivi de l\'alcool, une communauté privée et du coaching en option.', 'iPhone', 'Essai gratuit, puis abonnement'),
    ('Boire en pleine conscience et modérer', 'Fait pour la modération plutôt que la sobriété : objectifs, plan hebdomadaire, saisie dans l\'app ou par SMS, coaching en option et communauté.', 'iPhone', 'Essai gratuit, puis abonnement'),
@@ -210,7 +210,7 @@ LISTS_I18N['fr'] = {
   'h1': 'Apps pour arrêter plusieurs mauvaises habitudes à la fois, comparées',
   'lead': 'Si tu arrêtes plus d\'une chose, comme la cigarette et l\'alcool ou la vape et le scroll, choisis une app qui suit chaque habitude à part, pour qu\'une rechute sur l\'une ne remette pas tout à zéro. Roots, Quitzilla, I Am Sober, Quit All et Nomo le font ; elles diffèrent par le nombre d\'habitudes gratuites et la façon de montrer les progrès.',
   'apps': [
-   ('Plusieurs habitudes comme des plantes dans un jardin', 'Chaque habitude est sa propre plante avec son chrono, son compteur d\'argent et ses cartes ; une rechute ne remet à zéro que cette plante. Tous les jours sans font pousser un jardin commun. Une habitude gratuite, jusqu\'à quatre avec Roots Pro.', 'iPhone, iPad, Android', 'Gratuit pour une habitude, sans pub ; abonnement Roots Pro facultatif'),
+   ('Plusieurs habitudes comme des plantes dans un jardin', 'Chaque habitude est sa propre plante avec son chrono, son compteur d\'argent et ses cartes ; une rechute ne remet à zéro que cette plante. Tous les jours sans font pousser un jardin commun. Une habitude gratuite, jusqu\'à quatre avec Roots Pro.', 'iPhone, iPad, Android', 'Gratuit pour une habitude, sans pub ; abonnement Roots Pro facultatif, 7 jours de Pro offerts'),
    ('Suivre beaucoup d\'habitudes, avec raisons et journal', 'Un chrono d\'abstinence à la seconde, un calcul d\'argent avec récompenses, une liste de raisons et un journal. Son site dit que la version gratuite suit deux habitudes et Premium sans limite.', 'iPhone (Android selon son site)', IAP['fr']),
    ('Addictions avec communauté', 'Engagements quotidiens, analyse des déclencheurs, chronologie du sevrage et communauté ; suivre plus d\'addictions fait partie de Sober Plus.', 'iPhone, Apple Watch (Android selon son site)', IAP['fr']),
    ('SOS contre les envies, sans compte', 'Plusieurs habitudes à la fois, un mode SOS avec minuteur de 5 minutes et vidéos hors ligne, un calcul d\'économies et des rechutes notées sans jugement. Elle dit ne pas demander de compte, données gardées sur le téléphone.', 'iPhone, iPad', IAP['fr']),
@@ -226,7 +226,7 @@ LISTS_I18N['fr'] = {
   'h1': 'Apps ludiques pour arrêter une habitude, où quelque chose pousse tant que tu tiens',
   'lead': 'Plusieurs apps font pousser quelque chose en récompense, mais pour des usages différents. Forest fait pousser un arbre pendant une séance loin du téléphone. Habitica transforme les tâches en jeu de rôle. Build & Break arrose une plante avec des validations quotidiennes. Roots est fait pour arrêter : une plante pousse à chaque heure sans, de la graine à l\'arbre millénaire en 90 jours, et redevient une graine en cas de rechute.',
   'apps': [
-   ('Arrêter une habitude, avec une plante qui pousse toute seule', 'Pas de validation : la plante pousse seule à chaque heure sans, et tous les jours sans font grandir un jardin à dix étapes. Duels entre amis, badges, cartes quotidiennes et respiration contre les envies.', 'iPhone, iPad, Android', 'Gratuit pour une habitude, sans pub ; abonnement Roots Pro facultatif'),
+   ('Arrêter une habitude, avec une plante qui pousse toute seule', 'Pas de validation : la plante pousse seule à chaque heure sans, et tous les jours sans font grandir un jardin à dix étapes. Duels entre amis, badges, cartes quotidiennes et respiration contre les envies. Avec Pro : pin, cerisier ou bonsaï.', 'iPhone, iPad, Android', 'Gratuit pour une habitude, sans pub ; abonnement Roots Pro facultatif, 7 jours de Pro offerts'),
    ('Lâcher le téléphone pour se concentrer', 'Chaque minute de concentration fait pousser un arbre ; quitter l\'app le tue. Fait pour des séances de concentration et le temps d\'écran, pas pour arrêter une habitude sur des mois.', 'iPhone, Android, Chrome, Firefox', 'Gratuit, avec abonnement Plus facultatif'),
    ('Les tâches et bonnes habitudes en jeu de rôle', 'Crée un avatar, valide des tâches et habitudes réelles, gagne or, expérience et équipement, en groupe et en défis. Pour construire des habitudes et des tâches.', 'iPhone, iPad, web', IAP['fr']),
    ('Une plante arrosée par des validations quotidiennes', 'Chaque habitude est une plante : les validations l\'arrosent, un jour manqué la fait faner. Pour créer et casser des habitudes.', 'iPhone, iPad, Mac', IAP['fr']),
@@ -237,7 +237,7 @@ LISTS_I18N['fr'] = {
  },
 }
 
-_RES = ('iPhone, iPad, Android', 'Gratis para un hábito, sin anuncios; suscripción Roots Pro opcional')
+_RES = ('iPhone, iPad, Android', 'Gratis para un hábito, sin anuncios; suscripción Roots Pro opcional, 7 días de Pro de regalo')
 LISTS_I18N['es'] = {
  'vaping': {
   'slug': 'mejores-apps-dejar-de-vapear',
@@ -331,7 +331,7 @@ LISTS_I18N['es'] = {
   'h1': 'Apps gamificadas para dejar un mal hábito, donde algo crece mientras aguantas',
   'lead': 'Varias apps hacen crecer algo como recompensa, pero para usos distintos. Forest hace crecer un árbol durante una sesión lejos del celular. Habitica convierte las tareas en un juego de rol. Build & Break riega una planta con registros diarios. Roots está hecho para dejar hábitos: una planta crece cada hora sin el hábito, de semilla a árbol ancestral en 90 días, y vuelve a ser semilla si recaes.',
   'apps': [
-   ('Dejar un hábito, con una planta que crece sola', 'Sin registros diarios: la planta crece sola cada hora limpia, y todos los días limpios hacen crecer un jardín de diez etapas. Duelos con amigos, insignias, tarjetas diarias y respiración para los antojos.', *_RES),
+   ('Dejar un hábito, con una planta que crece sola', 'Sin registros diarios: la planta crece sola cada hora limpia, y todos los días limpios hacen crecer un jardín de diez etapas. Duelos con amigos, insignias, tarjetas diarias y respiración para los antojos. Con Pro: pino, cerezo o bonsái.', *_RES),
    ('Dejar el celular para concentrarte', 'Cada minuto de concentración hace crecer un árbol; si sales de la app, muere. Hecha para sesiones de concentración y tiempo de pantalla, no para dejar un hábito durante meses.', 'iPhone, Android, Chrome, Firefox', 'Gratis, con suscripción Plus opcional'),
    ('Tareas y buenos hábitos como juego de rol', 'Crea un avatar, marca tareas y hábitos reales, gana oro, experiencia y equipo, en grupos y retos. Para crear hábitos y tareas.', 'iPhone, iPad, web', IAP['es']),
    ('Una planta regada con registros diarios', 'Cada hábito es una planta: los registros diarios la riegan y un día perdido la marchita. Para crear y romper hábitos.', 'iPhone, iPad, Mac', IAP['es']),
@@ -348,7 +348,7 @@ UI['ro'] = {'glance': 'Pe scurt', 'app': 'Aplicație', 'best': 'Cea mai bună pe
 IAP['ro'] = 'Gratuită, cu cumpărături în aplicație'
 SUB['ro'] = 'Necesită abonament'
 FREE['ro'] = 'Gratuită'
-_RRO = ('iPhone, iPad, Android', 'Gratuită pentru un obicei, fără reclame; abonament Roots Pro opțional')
+_RRO = ('iPhone, iPad, Android', 'Gratuită pentru un obicei, fără reclame; abonament Roots Pro opțional, 7 zile de Pro cadou')
 LISTS_I18N['ro'] = {
  'vaping': {
   'slug': 'cele-mai-bune-aplicatii-renuntat-vape',
@@ -442,7 +442,7 @@ LISTS_I18N['ro'] = {
   'h1': 'Aplicații gamificate ca să te lași de un viciu, în care ceva crește cât timp reziști',
   'lead': 'Mai multe aplicații cresc ceva drept recompensă, dar pentru lucruri diferite. Forest crește un copac cât timp lași telefonul deoparte pentru o sesiune de concentrare. Habitica transformă sarcinile într-un joc de rol. Build & Break udă o plantă cu bifări zilnice. Roots e făcută pentru renunțare: o plantă crește cu fiecare oră fără viciu, de la sămânță la copac bătrân în 90 de zile, și redevine sămânță dacă recazi.',
   'apps': [
-   ('Să te lași de un viciu, cu o plantă care crește singură', 'Fără bifări: planta crește singură cu fiecare oră curată, iar toate zilele curate cresc o grădină cu zece etape. Dueluri cu prietenii, insigne, carduri zilnice și respirație pentru poftă.', *_RRO),
+   ('Să te lași de un viciu, cu o plantă care crește singură', 'Fără bifări: planta crește singură cu fiecare oră curată, iar toate zilele curate cresc o grădină cu zece etape. Dueluri cu prietenii, insigne, carduri zilnice și respirație pentru poftă. Cu Pro: pin, cireș sau bonsai.', *_RRO),
    ('Să lași telefonul ca să te concentrezi', 'Fiecare minut de concentrare crește un copac; dacă ieși din aplicație, copacul moare. Făcută pentru sesiuni de concentrare și timp pe ecran, nu pentru renunțarea la un viciu luni la rând.', 'iPhone, Android, Chrome, Firefox', 'Gratuită, cu abonament Plus opțional'),
    ('Sarcini și obiceiuri bune ca joc de rol', 'Îți faci un avatar, bifezi sarcini și obiceiuri reale, câștigi aur, experiență și echipament, în grupuri și provocări. Pentru construit obiceiuri și sarcini.', 'iPhone, iPad, web', IAP['ro']),
    ('O plantă udată de bifări zilnice', 'Fiecare obicei e o plantă: bifările zilnice o udă, iar o zi ratată o face să se ofilească. Pentru construit și rupt obiceiuri.', 'iPhone, iPad, Mac', IAP['ro']),

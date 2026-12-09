@@ -14,7 +14,7 @@ PLAY = 'https://play.google.com/store/apps/details?id=com.fineasbn.roots'
 
 def roots(best, text):
     return {'name': 'Roots: Quit Bad Habits & Grow (our app)', 'best': best, 'text': text,
-            'stores': 'iPhone, iPad, Android', 'price': 'Free for one habit, no ads; optional Roots Pro subscription',
+            'stores': 'iPhone, iPad, Android', 'price': 'Free for one habit, no ads; optional Roots Pro subscription, with 7 days of Pro as a gift',
             'links': [('App Store', IOS), ('Google Play', PLAY)], 'roots': True}
 
 LISTS = {
@@ -231,7 +231,7 @@ LISTS = {
   'lead': 'Several apps grow something as a reward, but for different jobs. Forest grows a tree while you stay off your phone for a focus session. Habitica turns tasks into an RPG. Build & Break waters a plant with daily check-ins. Roots is built for quitting: a plant grows every hour you stay off a habit, from seed to ancient tree in 90 days, and goes back to a seed if you slip.',
   'apps': [
    roots('Quitting a habit, with a plant that grows on its own',
-         'No check-ins: the plant grows by itself every hour you stay clean, and all your clean days grow a garden with ten stages. Duels with friends, badges, daily cards and craving breathing.'),
+         'No check-ins: the plant grows by itself every hour you stay clean, and all your clean days grow a garden with ten stages. Duels with friends, badges, daily cards and craving breathing. With Pro, pick a pine, cherry or bonsai.'),
    {'name': 'Forest (Seekrtech)', 'best': 'Staying off your phone to focus',
     'text': 'Every minute of focus grows a tree; leave the app and the tree dies. Built for focus sessions and phone time, not for quitting a habit over months.',
     'stores': 'iPhone, Android, Chrome, Firefox', 'price': 'Free, with an optional Plus subscription',

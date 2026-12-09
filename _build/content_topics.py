@@ -30,6 +30,7 @@ TOPICS = {
    'body': [
     'All your clean days together grow a garden through ten stages, from bare soil to stepping stones, a spring, flowers, a pond, lanterns and cherry blossom at a year. A slip never takes a stage away. Badges mark the first day, the first week, 30 days and three months.',
     'Add friends, see each other\'s gardens and duel on the same habit for 3, 7, 14 or 30 days: give in first and you lose. When a craving hits, 90 seconds of guided breathing help you keep the streak.',
+     'Each plant can be the classic one or, with Roots Pro, a pine, a cherry or a bonsai, each with its own five stages. Every account gets 7 days of Pro as a gift to try them. A small daily challenge in the garden, like a walk without your phone, keeps its own count and never touches your plant.',
    ],
    'faq': [
     ('Is Roots like Forest?', 'Both grow something while you hold out, but Forest is a focus timer for single sessions away from your phone. Roots tracks quitting a habit over days and months: your plant keeps growing as long as you stay clean.'),
@@ -65,6 +66,7 @@ TOPICS = {
    'body': [
     'Alle Tage ohne zusammen lassen einen Garten durch zehn Stufen wachsen, von kahler Erde über Trittsteine, eine Quelle, Blumen, einen Teich und Laternen bis zur Kirschblüte nach einem Jahr. Ein Rückfall nimmt keine Stufe weg. Abzeichen markieren den ersten Tag, die erste Woche, 30 Tage und drei Monate.',
     'Füge Freunde hinzu, seht eure Gärten und duelliert euch mit derselben Gewohnheit über 3, 7, 14 oder 30 Tage: Wer zuerst nachgibt, verliert. Wenn das Verlangen kommt, helfen 90 Sekunden geführtes Atmen, den Streak zu halten.',
+    'Jede Pflanze kann die klassische sein oder, mit Roots Pro, eine Kiefer, eine Kirsche oder ein Bonsai, jede mit eigenen fünf Stufen. Jedes Konto bekommt einmal 7 Tage Pro geschenkt, um sie auszuprobieren. Eine kleine tägliche Challenge im Garten, etwa ein Spaziergang ohne Handy, zählt für sich und berührt deine Pflanze nie.',
    ],
    'faq': [
     ('Ist Roots wie Forest?', 'Bei beiden wächst etwas, solange du durchhältst, aber Forest ist ein Fokus-Timer für einzelne Sitzungen ohne Handy. Roots begleitet das Aufgeben einer Gewohnheit über Tage und Monate: Deine Pflanze wächst, solange du ohne bleibst.'),
@@ -100,6 +102,7 @@ TOPICS = {
    'body': [
     'Tous tes jours sans font grandir un jardin à travers dix étapes, de la terre nue aux pas japonais, une source, des fleurs, un étang, des lanternes et des cerisiers en fleurs au bout d\'un an. Une rechute n\'enlève aucune étape. Des badges marquent le premier jour, la première semaine, 30 jours et trois mois.',
     'Ajoute des amis, voyez vos jardins et affrontez-vous en duel sur la même habitude pendant 3, 7, 14 ou 30 jours : le premier qui craque perd. Quand l\'envie arrive, 90 secondes de respiration guidée t\'aident à garder ta série.',
+    'Chaque plante peut être la classique ou, avec Roots Pro, un pin, un cerisier ou un bonsaï, chacun avec ses cinq étapes. Chaque compte reçoit une fois 7 jours de Pro en cadeau pour les essayer. Un petit défi quotidien dans le jardin, comme une marche sans téléphone, a son propre compteur et ne touche jamais à ta plante.',
    ],
    'faq': [
     ('Roots ressemble-t-il à Forest ?', 'Dans les deux, quelque chose pousse tant que tu tiens bon, mais Forest est un minuteur de concentration pour des séances loin du téléphone. Roots suit l\'arrêt d\'une habitude sur des jours et des mois : ta plante pousse tant que tu tiens.'),
@@ -135,6 +138,7 @@ TOPICS = {
    'body': [
     'Todos tus días limpios juntos hacen crecer un jardín en diez etapas, de tierra desnuda a un camino de piedras, un manantial, flores, un estanque, faroles y cerezos en flor al año. Una recaída no quita ninguna etapa. Las insignias marcan el primer día, la primera semana, 30 días y tres meses.',
     'Agrega amigos, vean sus jardines y compitan en un duelo con el mismo hábito durante 3, 7, 14 o 30 días: el primero que cede pierde. Cuando llega el antojo, 90 segundos de respiración guiada te ayudan a mantener la racha.',
+    'Cada planta puede ser la clásica o, con Roots Pro, un pino, un cerezo o un bonsái, cada uno con sus cinco etapas. Cada cuenta recibe una vez 7 días de Pro de regalo para probarlos. Un pequeño reto diario en el jardín, como caminar sin el teléfono, lleva su propia cuenta y nunca toca tu planta.',
    ],
    'faq': [
     ('¿Roots es como Forest?', 'En los dos algo crece mientras aguantas, pero Forest es un temporizador de concentración para sesiones lejos del celular. Roots acompaña dejar un hábito durante días y meses: tu planta crece mientras sigas limpio.'),
@@ -172,6 +176,7 @@ TOPICS['ro'] = {
   'body': [
    'Toate zilele curate la un loc cresc o grădină prin zece etape, de la pământ gol la pietre de călcat, un izvor, flori, un iaz, felinare și cireși înfloriți după un an. O recădere nu-ți ia nicio etapă. Insignele marchează prima zi, prima săptămână, 30 de zile și trei luni.',
    'Adaugi prieteni, vă vedeți grădinile și vă duelați pe același obicei 3, 7, 14 sau 30 de zile: cine cedează primul pierde. Când vine pofta, 90 de secunde de respirație ghidată te ajută să-ți păstrezi seria.',
+   'Fiecare plantă poate fi cea clasică sau, cu Roots Pro, un pin, un cireș sau un bonsai, fiecare cu cele cinci etape ale lui. Fiecare cont primește o dată 7 zile de Pro cadou ca să le încerci. O mică provocare zilnică în grădină, de exemplu o plimbare fără telefon, își ține propriul număr și nu-ți atinge niciodată planta.',
   ],
   'faq': [
    ('Roots e ca Forest?', 'În amândouă crește ceva cât timp reziști, dar Forest e un cronometru de concentrare pentru sesiuni fără telefon. Roots te însoțește când te lași de un obicei, zile și luni la rând: planta crește cât timp rămâi curat.'),

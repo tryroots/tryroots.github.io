@@ -22,14 +22,17 @@ RO = {
   'body': [
    'Un contor de zile e un număr pe care îl uiți. Roots îl transformă în ceva ce poți vedea: o sămânță care devine lăstar după o zi, puiet după o săptămână, copac după 30 de zile și copac bătrân la 90 de zile. Dacă recazi, planta redevine sămânță. Fiecare zi curată crește și grădina ta, care trece prin zece etape și nu pierde niciuna.',
    'În fiecare plantă găsești un cronometru live, banii economisiți, un card nou pentru fiecare zi curată, un exercițiu de respirație de 90 de secunde pentru poftă și tiparul din spatele recăderilor. Poți adăuga prieteni și îi poți provoca la un duel pe același obicei. Aplicația e în engleză, germană, franceză și spaniolă.',
+   'Fiecare cont primește o dată o săptămână de Roots Pro cadou: până la patru plante, toate cardurile și un pin, un cireș sau un bonsai în locul plantei clasice. Nu cumperi nimic și nu anulezi nimic; în ziua 8 revii la Free, dacă nu alegi Pro. În grădină te așteaptă și o mică provocare a zilei („Today\'s challenge”), de exemplu 10 minute de mers pe jos fără telefon.',
   ],
  },
  'how': {
   'items': [
    ('O plantă pentru fiecare obicei', 'Sămânță, lăstar (1 zi), puiet (7 zile), copac (30 de zile), copac bătrân (90 de zile). O recădere trimite planta înapoi la sămânță.'),
+   ('Îți alegi copacul', 'Plantezi fiecare obicei ca planta clasică sau, cu Pro, ca pin, cireș sau bonsai. Îl poți schimba mai târziu; planta își păstrează zilele și etapa.'),
    ('O grădină care nu se micșorează', 'Toate zilele curate se adună într-o grădină cu zece etape, de la pământ gol la cireși înfloriți după un an. O recădere nu-ți ia nicio etapă.'),
    ('Cronometru live și banii păstrați', 'Zile, ore, minute și secunde de la ultima dată, pentru fiecare obicei, și cât n-ai cheltuit pe el. Nu notezi nimic.'),
    ('Un card nou în fiecare zi curată', 'Ce se întâmplă în corpul tău, o idee pentru ziua respectivă și praguri: 1, 3, 7, 14, 30, 90, 180 și 365 de zile.'),
+   ('O mică provocare în fiecare zi', 'Un lucru mic de făcut azi, de exemplu 10 minute de mers fără telefon sau 10 flotări când vine pofta. Nu-ți mișcă niciodată planta, iar dacă o sari nu pierzi nimic.'),
    ('Ajutor când vine pofta', 'Apeși „I\'m resisting” și respiri ghidat 90 de secunde. Pofta trece, seria rămâne.'),
    ('Tiparul tău', 'Dacă recazi, Roots te întreabă ce a declanșat recăderea: stres, plictiseală, singurătate, o petrecere, alți oameni. Apoi îți arată declanșatorul numărul unu.'),
    ('Prieteni și dueluri', 'Adaugi prieteni, vă vedeți grădinile și vă duelați pe același obicei 3, 7, 14 sau 30 de zile. Cine cedează primul pierde.'),
@@ -37,13 +40,13 @@ RO = {
  },
  'plans': {
   'free_title': 'Gratuit, pentru totdeauna',
-  'free': 'Un obicei, toată grădina, cronometrul live, banii economisiți, toate cele opt praguri și insignele, cardul zilei, exercițiul de respirație, prieteni, un duel o dată pe 3 sau 7 zile și tot istoricul tău. Fără reclame.',
+  'free': 'Un obicei, toată grădina, cronometrul live, banii economisiți, toate cele opt praguri și insignele, cardul zilei, o mică provocare zilnică, exercițiul de respirație, prieteni, un duel o dată pe 3 sau 7 zile și tot istoricul tău. Fără reclame.',
   'pro_title': 'Roots Pro (opțional)',
-  'pro': ['Până la patru obiceiuri deodată', 'Toate cardurile, inclusiv zilele ratate', 'Tiparul din spatele recăderilor', 'Dueluri nelimitate, până la 30 de zile', 'Emoji personalizat pentru fiecare obicei'],
-  'note': 'Abonament lunar sau anual, afișat în aplicație în moneda ta. Îl anulezi oricând.',
+  'pro': ['Până la patru obiceiuri deodată', 'Copaci: pin, cireș, bonsai', 'Toate cardurile, inclusiv zilele ratate', 'Tiparul din spatele recăderilor', 'Dueluri nelimitate, până la 30 de zile', 'Emoji personalizat pentru fiecare obicei'],
+  'note': 'Abonament lunar sau anual, afișat în aplicație în moneda ta. Îl anulezi oricând. Fiecare cont primește o dată 7 zile de Pro cadou: nu cumperi nimic, nu anulezi nimic.',
  },
  'faq_shared': [
-  ('Roots e gratuit?', 'Da. Roots se descarcă gratuit și e gratuit pentru totdeauna pentru un obicei, fără reclame. Roots Pro e un abonament lunar sau anual opțional, pentru până la patru obiceiuri și câteva extra.'),
+  ('Roots e gratuit?', 'Da. Roots se descarcă gratuit și e gratuit pentru totdeauna pentru un obicei, fără reclame. Roots Pro e un abonament lunar sau anual opțional, pentru până la patru obiceiuri și câteva extra. Fiecare cont primește o dată 7 zile de Pro cadou, fără să anulezi nimic.'),
   ('Pe ce telefoane merge Roots?', 'iPhone și iPad (App Store) și telefoane Android (Google Play).'),
   ('În ce limbă e aplicația?', 'Aplicația e în engleză, germană, franceză și spaniolă; încă nu e în română. Textele sunt scurte, iar obiceiurile ți le numești cum vrei, și în română.'),
   ('Ce se întâmplă dacă recad?', 'Apeși „I gave in”. Planta acelui obicei redevine sămânță, iar Roots te întreabă ce a declanșat recăderea. Grădina păstrează fiecare etapă atinsă, iar istoricul fiecare serie.'),

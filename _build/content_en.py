@@ -1,5 +1,5 @@
 # English content for the Roots site. Every claim here matches the live app
-# (1.0.5) and the store listings; keep it that way. No medical promises.
+# (1.0.6) and the store listings; keep it that way. No medical promises.
 
 EN = {
  'lang': 'en', 'locale': 'en_US', 'lang_name': 'English',
@@ -22,14 +22,17 @@ EN = {
   'body': [
    'A streak counter is a number you forget about. Roots turns it into something you can see: a seed that becomes a sprout after one day, a sapling after a week, a tree after 30 days and an ancient tree at 90 days. Slip up, and the plant goes back to a seed. Every clean day also adds to your garden, which grows through ten stages and never loses one.',
    'Inside each plant there is a live timer, the money you have kept, a new card for every clean day, a 90-second breathing exercise for cravings, and the pattern behind your slips. You can add friends and challenge them to a duel on the same habit.',
+   'Every account gets one week of Roots Pro as a gift, once: up to four plants, every card, and a pine, cherry or bonsai instead of the classic plant. Nothing to buy and nothing to cancel; on day 8 you are back on Free unless you choose Pro. A small challenge for the day also waits in the garden, like a 10-minute walk without your phone.',
   ],
  },
  'how': {
   'items': [
    ('A plant for every habit', 'Seed, sprout (1 day), sapling (7 days), tree (30 days), ancient tree (90 days). A slip sends the plant back to a seed.'),
+   ('Choose your tree', 'Plant each habit as the classic plant, or with Pro as a pine, a cherry or a bonsai. You can change it later; the plant keeps its days and its stage.'),
    ('A garden that never shrinks', 'All your clean days add up into a garden with ten stages, from bare soil to cherry blossom at a year. A slip never takes a stage away.'),
    ('A live timer and the money kept', 'Days, hours, minutes and seconds since the last time, for each habit, and what you have not spent on it. Nothing to log.'),
    ('A new card every clean day', 'What is happening in your body, a mindset for the day, and milestones: 1, 3, 7, 14, 30, 90, 180 and 365 days.'),
+   ('A small challenge every day', 'One small thing to do today, like a 10-minute walk without your phone or 10 push-ups when a craving hits. It never moves your plant, and skipping it costs nothing.'),
    ('Help when a craving hits', 'Tap "I\'m resisting" for 90 seconds of guided breathing. The craving passes, the streak stays.'),
    ('Your own pattern', 'If you slip, Roots asks what set it off: stress, boredom, loneliness, celebration, other people. It then shows your number one trigger.'),
    ('Friends and duels', 'Add friends, see each other\'s gardens, and duel on the same habit for 3, 7, 14 or 30 days. Give in first and you lose.'),
@@ -37,13 +40,13 @@ EN = {
  },
  'plans': {
   'free_title': 'Free, forever',
-  'free': 'One habit, the full garden, the live timer, money saved, all eight milestones and the badges, today\'s card, the breathing exercise, friends, one duel at a time over 3 or 7 days, and your complete history. No ads.',
+  'free': 'One habit, the full garden, the live timer, money saved, all eight milestones and the badges, today\'s card, a small daily challenge, the breathing exercise, friends, one duel at a time over 3 or 7 days, and your complete history. No ads.',
   'pro_title': 'Roots Pro (optional)',
-  'pro': ['Up to four habits at once', 'Every card, including the days you missed', 'The pattern behind your slips (trigger insights)', 'Unlimited duels, up to 30 days', 'Custom emoji for any habit'],
-  'note': 'Monthly or yearly subscription, shown in your own currency in the app. Cancel any time.',
+  'pro': ['Up to four habits at once', 'Pine, cherry and bonsai trees', 'Every card, including the days you missed', 'The pattern behind your slips (trigger insights)', 'Unlimited duels, up to 30 days', 'Custom emoji for any habit'],
+  'note': 'Monthly or yearly subscription, shown in your own currency in the app. Cancel any time. Every account gets 7 days of Pro as a gift, once: nothing to buy, nothing to cancel.',
  },
  'faq_shared': [
-  ('Is Roots free?', 'Yes. Roots is free to download and free forever for one habit, with no ads. Roots Pro is an optional monthly or yearly subscription for up to four habits and a few extras.'),
+  ('Is Roots free?', 'Yes. Roots is free to download and free forever for one habit, with no ads. Roots Pro is an optional monthly or yearly subscription for up to four habits and a few extras. Every account gets 7 days of Pro as a gift, once, with nothing to cancel.'),
   ('Which phones does Roots work on?', 'iPhone and iPad (App Store) and Android phones (Google Play).'),
   ('Which languages is Roots in?', 'English, German, French and Spanish.'),
   ('What happens if I slip?', 'Tap "I gave in". The plant for that habit goes back to a seed, and Roots asks what triggered it. Your garden keeps every stage it has reached, and your history keeps every streak.'),
@@ -199,7 +202,7 @@ EN = {
   'lead': 'If you are choosing between quit apps, here is what Roots does differently. Some well-known apps focus on one habit: QuitNow!, Smoke Free and Kwit on smoking, Brainbuddy on porn. Others, like Quitzilla and I Am Sober, track several habits as counters. Roots tracks any habit, and shows your progress as a living plant and garden.',
   'points': [
    ('Any habit, one app', 'Smoking, vaping, alcohol, porn, social media, junk food, gambling, gaming, or one you name. Up to four at once with Roots Pro.'),
-   ('A plant instead of a number', 'Each habit is a plant that grows from seed to ancient tree in 90 days and goes back to a seed if you slip. All your clean days grow a garden that never loses a stage.'),
+   ('A plant instead of a number', 'Each habit is a plant that grows from seed to ancient tree in 90 days and goes back to a seed if you slip. All your clean days grow a garden that never loses a stage. With Pro, the plant can be a pine, a cherry or a bonsai.'),
    ('Free for one habit, with no ads', 'The free plan has no time limit and no ads. Pro is optional.'),
    ('Help in the moment', 'A 90-second breathing exercise for cravings, and a trigger question after a slip that shows your pattern.'),
    ('Friends and duels', 'Duel a friend on the same habit for 3 to 30 days.'),

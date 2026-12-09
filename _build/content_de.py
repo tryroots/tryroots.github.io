@@ -21,14 +21,17 @@ DE = {
   'body': [
    'Ein Streak-Zähler ist eine Zahl, die man vergisst. Roots macht daraus etwas, das du sehen kannst: ein Samen, der nach einem Tag ein Keimling ist, nach einer Woche ein Sämling, nach 30 Tagen ein Baum und nach 90 Tagen ein uralter Baum. Bei einem Rückfall wird die Pflanze wieder zum Samen. Jeder Tag ohne lässt außerdem deinen Garten wachsen: zehn Stufen, und keine geht je verloren.',
    'In jeder Pflanze findest du einen Live-Timer, das gesparte Geld, eine neue Karte für jeden Tag ohne, eine 90-Sekunden-Atemübung gegen Verlangen und das Muster hinter deinen Rückfällen. Du kannst Freunde hinzufügen und sie zu einem Duell mit derselben Gewohnheit herausfordern.',
+   'Jedes Konto bekommt einmal eine Woche Roots Pro geschenkt: bis zu vier Pflanzen, jede Karte und eine Kiefer, eine Kirsche oder ein Bonsai statt der klassischen Pflanze. Nichts zu kaufen, nichts zu kündigen; an Tag 8 bist du wieder bei Free, außer du wählst Pro. Im Garten wartet außerdem jeden Tag eine kleine Challenge, etwa 10 Minuten spazieren ohne Handy.',
   ],
  },
  'how': {
   'items': [
    ('Eine Pflanze pro Gewohnheit', 'Samen, Keimling (1 Tag), Sämling (7 Tage), Baum (30 Tage), uralter Baum (90 Tage). Ein Rückfall macht die Pflanze wieder zum Samen.'),
+   ('Wähle deinen Baum', 'Pflanze jede Gewohnheit als klassische Pflanze oder mit Pro als Kiefer, Kirsche oder Bonsai. Du kannst ihn später ändern; die Pflanze behält ihre Tage und ihre Stufe.'),
    ('Ein Garten, der nie schrumpft', 'Alle Tage ohne zählen zusammen für einen Garten mit zehn Stufen, von kahler Erde bis zur Kirschblüte nach einem Jahr. Ein Rückfall nimmt keine Stufe weg.'),
    ('Live-Timer und gespartes Geld', 'Tage, Stunden, Minuten und Sekunden seit dem letzten Mal, für jede Gewohnheit, und was du dafür nicht ausgegeben hast. Nichts einzutragen.'),
    ('Jeden Tag eine neue Karte', 'Was gerade in deinem Körper passiert, ein Gedanke für den Tag und Meilensteine: 1, 3, 7, 14, 30, 90, 180 und 365 Tage.'),
+   ('Jeden Tag eine kleine Challenge', 'Eine kleine Sache für heute, etwa 10 Minuten spazieren ohne Handy oder 10 Liegestütze, wenn das Verlangen kommt. Sie bewegt deine Pflanze nie, und Auslassen kostet nichts.'),
    ('Hilfe, wenn das Verlangen kommt', 'Tippe auf „Ich halte durch“ für 90 Sekunden geführtes Atmen. Das Verlangen geht, der Streak bleibt.'),
    ('Dein eigenes Muster', 'Nach einem Rückfall fragt Roots, was ihn ausgelöst hat: Stress, Langeweile, Einsamkeit, Feiern, andere Menschen. Dann zeigt es deinen Auslöser Nummer eins.'),
    ('Freunde und Duelle', 'Füge Freunde hinzu, seht eure Gärten und duelliert euch mit derselben Gewohnheit über 3, 7, 14 oder 30 Tage. Wer zuerst nachgibt, verliert.'),
@@ -36,13 +39,13 @@ DE = {
  },
  'plans': {
   'free_title': 'Für immer gratis',
-  'free': 'Eine Gewohnheit, der ganze Garten, der Live-Timer, das gesparte Geld, alle acht Meilensteine und die Abzeichen, die Karte des Tages, die Atemübung, Freunde, ein Duell gleichzeitig über 3 oder 7 Tage und deine komplette Geschichte. Keine Werbung.',
+  'free': 'Eine Gewohnheit, der ganze Garten, der Live-Timer, das gesparte Geld, alle acht Meilensteine und die Abzeichen, die Karte des Tages, eine kleine Challenge pro Tag, die Atemübung, Freunde, ein Duell gleichzeitig über 3 oder 7 Tage und deine komplette Geschichte. Keine Werbung.',
   'pro_title': 'Roots Pro (optional)',
-  'pro': ['Bis zu vier Gewohnheiten gleichzeitig', 'Jede Karte, auch die verpassten Tage', 'Das Muster hinter deinen Rückfällen', 'Unbegrenzte Duelle, bis zu 30 Tage', 'Eigene Emojis für jede Gewohnheit'],
-  'note': 'Monats- oder Jahresabo, in der App in deiner Währung angezeigt. Jederzeit kündbar.',
+  'pro': ['Bis zu vier Gewohnheiten gleichzeitig', 'Bäume: Kiefer, Kirsche, Bonsai', 'Jede Karte, auch die verpassten Tage', 'Das Muster hinter deinen Rückfällen', 'Unbegrenzte Duelle, bis zu 30 Tage', 'Eigene Emojis für jede Gewohnheit'],
+  'note': 'Monats- oder Jahresabo, in der App in deiner Währung angezeigt. Jederzeit kündbar. Jedes Konto bekommt einmal 7 Tage Pro geschenkt: nichts zu kaufen, nichts zu kündigen.',
  },
  'faq_shared': [
-  ('Ist Roots kostenlos?', 'Ja. Roots ist kostenlos zu laden und für eine Gewohnheit für immer gratis, ohne Werbung. Roots Pro ist ein optionales Monats- oder Jahresabo für bis zu vier Gewohnheiten und ein paar Extras.'),
+  ('Ist Roots kostenlos?', 'Ja. Roots ist kostenlos zu laden und für eine Gewohnheit für immer gratis, ohne Werbung. Roots Pro ist ein optionales Monats- oder Jahresabo für bis zu vier Gewohnheiten und ein paar Extras. Jedes Konto bekommt einmal 7 Tage Pro geschenkt, ohne etwas kündigen zu müssen.'),
   ('Auf welchen Handys läuft Roots?', 'iPhone und iPad (App Store) und Android-Handys (Google Play).'),
   ('In welchen Sprachen gibt es Roots?', 'Deutsch, Englisch, Französisch und Spanisch.'),
   ('Was passiert bei einem Rückfall?', 'Tippe auf „Schwach geworden“. Die Pflanze dieser Gewohnheit wird wieder zum Samen, und Roots fragt, was ihn ausgelöst hat. Dein Garten behält jede erreichte Stufe, und deine Geschichte jeden Streak.'),
