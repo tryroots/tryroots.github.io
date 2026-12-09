@@ -13,10 +13,12 @@ from content_en import EN
 from content_de import DE
 from content_fr import FR
 from content_es import ES
+from content_topics import TOPICS as TOPIC_TEXT
 
 SITE = 'https://tryroots.github.io'
 LANGS = [EN, DE, FR, ES]
 INTENTS = ['smoking', 'vaping', 'drinking', 'porn', 'social', 'gambling', 'food', 'gaming']
+TOPICS = ['multi', 'grow']
 APPLE_ID, PKG = '6808912952', 'com.fineasbn.roots'
 IOS_URL = f'https://apps.apple.com/app/id{APPLE_ID}'
 PLAY_URL = f'https://play.google.com/store/apps/details?id={PKG}'
@@ -36,6 +38,17 @@ def home_path(L):
 def intent_path(L, key):
     base = '' if L['lang'] == 'en' else f"/{L['lang']}"
     return f"{base}/{L['intents'][key]['slug']}/"
+
+
+def topic_path(L, key):
+    base = '' if L['lang'] == 'en' else f"/{L['lang']}"
+    return f"{base}/{TOPIC_TEXT[L['lang']][key]['slug']}/"
+
+
+def section_topics(L, exclude=None):
+    T = TOPIC_TEXT[L['lang']]
+    links = ''.join(f'<li><a href="{topic_path(L, k)}">{e(T[k]["short"])}</a></li>' for k in TOPICS if k != exclude)
+    return f'<section><h2>{e(T["more"])}</h2><ul class="habits">{links}</ul></section>'
 
 
 def abs_url(p):
@@ -191,6 +204,7 @@ def build_intents():
             faqs = I['faq'] + L['faq_shared'][:3]
             blocks.append(section_faq(L, faqs))
             blocks.append(section_habits(L, L['ui']['other'], exclude=key))
+            blocks.append(section_topics(L))
             path = alt[L['lang']]
             write(path, page(L, path, I['title'], I['meta'], I['h1'], I['lead'], blocks, alt,
                              [app_jsonld(L, path), faq_jsonld(faqs)], f'{L["lang"]}-{I["slug"]}'))
@@ -201,7 +215,27 @@ def build_intents():
 def home_blocks(L):
     H = L['home']
     return [f'<section class="split">{shot(L, "3-garden-grows")}<div>' + ''.join(f'<p>{e(p)}</p>' for p in H['body']) + '</div></section>',
-            section_habits(L, L['ui']['all_habits']), section_how(L), section_plans(L), section_faq(L, L['faq_shared'])]
+            section_habits(L, L['ui']['all_habits']), section_topics(L), section_how(L), section_plans(L), section_faq(L, L['faq_shared'])]
+
+
+def build_topics():
+    urls = []
+    for key in TOPICS:
+        alt = {L['lang']: topic_path(L, key) for L in LANGS}
+        for L in LANGS:
+            I = TOPIC_TEXT[L['lang']][key]
+            blocks = [f'<section class="split">{shot(L, I["shot"])}<div>' +
+                      ''.join(f'<p>{e(p)}</p>' for p in I['body']) + '</div></section>']
+            blocks += [section_how(L), section_plans(L)]
+            faqs = I['faq'] + L['faq_shared'][:3]
+            blocks.append(section_faq(L, faqs))
+            blocks.append(section_habits(L, L['ui']['all_habits']))
+            blocks.append(section_topics(L, exclude=key))
+            path = alt[L['lang']]
+            write(path, page(L, path, I['title'], I['meta'], I['h1'], I['lead'], blocks, alt,
+                             [app_jsonld(L, path), faq_jsonld(faqs)], f'{L["lang"]}-{I["slug"]}'))
+            urls.append((path, alt))
+    return urls
 
 
 def build_homes():
@@ -281,6 +315,9 @@ def build_llms():
     for k in INTENTS:
         I = L['intents'][k]
         lines.append(f'- [{I["short"]} with Roots]({abs_url(intent_path(L, k))}): {I["meta"]}')
+    for k in TOPICS:
+        T = TOPIC_TEXT['en'][k]
+        lines.append(f'- [{T["short"]}]({abs_url(topic_path(L, k))}): {T["meta"]}')
     lines.append(f'- [Roots compared with other quit apps]({SITE}/alternatives/)')
     for X in LANGS[1:]:
         lines.append(f'- [{X["lang_name"]}]({abs_url(home_path(X))})')
@@ -291,7 +328,7 @@ def build_shots():
     from PIL import Image
     out = os.path.join(ROOT, 'assets', 'shots')
     os.makedirs(out, exist_ok=True)
-    names = {I['shot'] for L in LANGS for I in L['intents'].values()} | {'3-garden-grows'}
+    names = {I['shot'] for L in LANGS for I in L['intents'].values()} | {'3-garden-grows'} | {TOPIC_TEXT['en'][k]['shot'] for k in TOPICS}
     for L in LANGS:
         src_dir = os.path.join(SHOTS_SRC, 'ios67') if L['lang'] == 'en' else os.path.join(SHOTS_SRC, L['lang'], 'ios67')
         for n in sorted(names):
@@ -305,7 +342,7 @@ def build_shots():
 
 if __name__ == '__main__':
     build_shots()
-    urls = build_intents()
+    urls = build_intents() + build_topics()
     hurls, alt = build_homes()
     build_en_home(alt)
     urls += hurls + build_alternatives()

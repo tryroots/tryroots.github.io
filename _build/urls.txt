@@ -2,6 +2,8 @@ https://tryroots.github.io/
 https://tryroots.github.io/alternatives/
 https://tryroots.github.io/de/
 https://tryroots.github.io/de/alkohol-aufhoeren/
+https://tryroots.github.io/de/app-mit-wachsender-pflanze/
+https://tryroots.github.io/de/eine-app-fuer-alle-gewohnheiten/
 https://tryroots.github.io/de/gaming-aufhoeren/
 https://tryroots.github.io/de/gluecksspiel-aufhoeren/
 https://tryroots.github.io/de/pornos-aufhoeren/
@@ -10,6 +12,7 @@ https://tryroots.github.io/de/social-media-aufhoeren/
 https://tryroots.github.io/de/vapen-aufhoeren/
 https://tryroots.github.io/de/zucker-junkfood-aufhoeren/
 https://tryroots.github.io/es/
+https://tryroots.github.io/es/app-gamificada-para-dejar-habitos/
 https://tryroots.github.io/es/dejar-de-fumar/
 https://tryroots.github.io/es/dejar-de-vapear/
 https://tryroots.github.io/es/dejar-el-alcohol/
@@ -18,7 +21,9 @@ https://tryroots.github.io/es/dejar-el-porno/
 https://tryroots.github.io/es/dejar-las-apuestas/
 https://tryroots.github.io/es/dejar-los-videojuegos/
 https://tryroots.github.io/es/dejar-redes-sociales/
+https://tryroots.github.io/es/una-app-para-varios-habitos/
 https://tryroots.github.io/fr/
+https://tryroots.github.io/fr/app-ludique-pour-arreter/
 https://tryroots.github.io/fr/arreter-alcool/
 https://tryroots.github.io/fr/arreter-de-fumer/
 https://tryroots.github.io/fr/arreter-de-vapoter/
@@ -27,6 +32,9 @@ https://tryroots.github.io/fr/arreter-jeux-video/
 https://tryroots.github.io/fr/arreter-porno/
 https://tryroots.github.io/fr/arreter-reseaux-sociaux/
 https://tryroots.github.io/fr/arreter-sucre-malbouffe/
+https://tryroots.github.io/fr/une-app-pour-toutes-les-habitudes/
+https://tryroots.github.io/gamified-quit-app/
+https://tryroots.github.io/one-app-for-all-habits/
 https://tryroots.github.io/quit-drinking/
 https://tryroots.github.io/quit-gambling/
 https://tryroots.github.io/quit-gaming/

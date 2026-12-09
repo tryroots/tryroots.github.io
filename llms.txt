@@ -25,6 +25,8 @@ Roots is a free mobile app (iPhone, iPad, Android) for quitting a habit. Each ha
 - [Quit gambling with Roots](https://tryroots.github.io/quit-gambling/): Roots is a free app for iPhone and Android to help you quit gambling and betting: count gamble-free days, the money you have kept, and grow a plant every day you hold out.
 - [Quit sugar and junk food with Roots](https://tryroots.github.io/quit-junk-food/): Roots is a free app for iPhone and Android to quit junk food, fast food or sugar: count your clean days, the money kept, and grow a plant and a garden as they add up.
 - [Quit gaming with Roots](https://tryroots.github.io/quit-gaming/): Roots is a free app for iPhone and Android to quit gaming or a single game: a streak timer, a card every clean day, duels with friends and a plant that grows while you stay off.
+- [One app for several habits](https://tryroots.github.io/one-app-for-all-habits/): Roots is one free iPhone and Android app to quit several habits at once: smoking, vaping, alcohol, porn, social media, junk food, gambling, gaming. Each has its own plant, timer and money saved.
+- [A plant that grows while you quit](https://tryroots.github.io/gamified-quit-app/): Roots turns quitting into a living plant: a seed grows into an ancient tree in 90 days while you stay off a habit, and goes back to a seed if you slip. Free on iPhone and Android.
 - [Roots compared with other quit apps](https://tryroots.github.io/alternatives/)
 - [Deutsch](https://tryroots.github.io/de/)
 - [Français](https://tryroots.github.io/fr/)
