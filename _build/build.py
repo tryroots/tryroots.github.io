@@ -425,4 +425,6 @@ if __name__ == '__main__':
     all_urls = build_sitemap(urls)
     build_llms()
     open(os.path.join(HERE, 'urls.txt'), 'w').write('\n'.join(sorted(all_urls)) + '\n')
+    # Plain-text sitemap too: Search Console accepts it, and it is a fallback when the XML one is slow to fetch.
+    write('/sitemap.txt', '\n'.join(sorted(all_urls)) + '\n')
     print(len(all_urls), 'urls')
